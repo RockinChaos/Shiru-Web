@@ -1,0 +1,31 @@
+{
+  "name": "shiru-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official landing site for Shiru",
+  "author": "RockinChaos",
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RockinChaos/Shiru-Web.git"
+  },
+  "homepage": "https://shiru.app",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite build && vite preview --host"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.0",
+    "svelte": "^5.56.9",
+    "vite": "^8.2.1"
+  },
+  "dependencies": {
+    "@lucide/svelte": "^1.31.0",
+    "dompurify": "^3.4.13",
+    "marked": "^18.0.9",
+    "svelte-spa-router": "^5.1.1"
+  }
+}
