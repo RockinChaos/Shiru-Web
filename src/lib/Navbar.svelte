@@ -30,7 +30,7 @@
    */
   function isActive(href) {
     const current = router.location
-    return !!current && current !== '/' && current !== '/#' && href.slice(1).startsWith(current)
+    return !!current && current !== '/' && current !== '#/' && href.slice(1).startsWith(current)
   }
 
   onMount(() => {
@@ -41,7 +41,7 @@
 
 <header class='nav'>
   <div class='container nav-inner'>
-    <a href='/#' class='brand'>
+    <a href='#/' class='brand'>
       <img src='./images/logo_filled.png' alt='Shiru search page with filters' />
     </a>
 

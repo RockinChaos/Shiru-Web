@@ -50,7 +50,7 @@
           <h2>Episode Does Not Exist</h2>
           <p class='text-muted'>The page you are looking for was skipped, filler, or never aired.</p>
           <div class='seekbar-divider section-divider' style='--seek: {progress}%'></div>
-          <a class='btn action-btn btn-primary' href='/#'>Return Home</a>
+          <a class='btn action-btn btn-primary' href='#/'>Return Home</a>
         </div>
       {/if}
     </div>

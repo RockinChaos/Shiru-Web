@@ -21,7 +21,7 @@
    */
   function isActive(href) {
     const current = router.location
-    return !!current && current !== '/' && current !== '/#' && href.slice(1).startsWith(current)
+    return !!current && current !== '/' && current !== '#/' && href.slice(1).startsWith(current)
   }
 </script>
 
